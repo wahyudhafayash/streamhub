@@ -61,7 +61,7 @@ export default async function Home() {
       type: "donation",
       platform: "deactive",
       label: "comming soon",
-      url: process.env.NEXT_PUBLIC_TAKO_LINK || "#",
+      url:  "#",
       icon: "Coffee",
     },
   ];
