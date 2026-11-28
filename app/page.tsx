@@ -55,15 +55,15 @@ export default async function Home() {
       url: process.env.NEXT_PUBLIC_SOCIABUZZ_LINK || "#",
       icon: "Coffee",
       highlight: true,
-    },
-    {
-      id: "donate-2",
-      type: "donation",
-      platform: "Tako",
-      label: "Support via Tako",
-      url: process.env.NEXT_PUBLIC_TAKO_LINK || "#",
-      icon: "Coffee",
-    },
+    // },
+    // {
+    //   id: "donate-2",
+    //   type: "donation",
+    //   platform: "Tako",
+    //   label: "Support via Tako",
+    //   url: process.env.NEXT_PUBLIC_TAKO_LINK || "#",
+    //   icon: "Coffee",
+    // },
   ];
 
   const socialLinks = [
